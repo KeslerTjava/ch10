@@ -45,6 +45,12 @@ public class Fraction {
     }
 
     // mutators
+    public void increaseNum(){
+		numerator++;
+	}
+	public void increaseDenom(){
+		denominator++;
+	}
     public void setNum(int n) {
         numerator = n;
     }
